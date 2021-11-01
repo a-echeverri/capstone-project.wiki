@@ -1,12 +1,13 @@
-Welcome to the capstone-project wiki!
+Welcome to the Cocktail Party wiki!
 
 ## Technologies Used
 * Javascript
 * HTML/CSS
 * Node.js
-* Express
+* Flask
 * Postgres
-* Sequelize
+* SQLAlchemy
+* Alembic
 * Heroku
 * Git
 
