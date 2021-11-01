@@ -13,4 +13,4 @@ Welcome to the Cocktail Party wiki!
 
 ## Database Schema
 
-![](https://github.com/a-echeverri/solo-project/blob/main/soundcloud.jpeg)
+![](https://i.imgur.com/NSsHPKG.png)
